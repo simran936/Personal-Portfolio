@@ -24,7 +24,7 @@ export const experience = [
     role: "Full Stack Developer Apprentice",
     company: "Techpile Technology",
     location: "Lucknow (On-site)",
-    duration: "Aug 2024 – Mar 2025",
+    duration: "Aug 2025 – Mar 2026",
     type: "Apprenticeship",
     points: [
       "Completed an 8-month intensive MERN Stack apprenticeship, focusing on developing scalable, production-ready web applications using industry-standard clean code practices.",
